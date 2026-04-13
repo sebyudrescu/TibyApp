@@ -1,9 +1,23 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import Products from "@/components/Products";
+import About from "@/components/About";
+import Newsletter from "@/components/Newsletter";
+import Footer from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <Navbar />
+      <main className="pt-20 md:pt-32 lg:pt-[216px]">
+        <Hero />
+        <Features />
+        <Products />
+        <About />
+        <Newsletter />
+      </main>
+      <Footer />
+    </>
   );
 }
